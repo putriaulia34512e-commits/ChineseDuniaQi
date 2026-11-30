@@ -23,13 +23,7 @@
     },
     "download": {
       "sl": [
-        "https://sfl.gl/JL4wz2",
-        "https://sfl.gl/KCIP23y",
-        "https://sfl.gl/xcXTACL",
-        "https://sfl.gl/2JaBfPC",
-        "https://sfl.gl/9bP81Z",
-        "https://sfl.gl/0zUhEwL",
-        "https://www.mediafire.com/file/9bo70gpx69k7o3q/Daqian_Town_E07_subtitle_Indonesia.mp4/file"
+        "#"
       ]
     }
   },
@@ -67,6 +61,61 @@
       ]
     }
   },
+  {
+      "judul": "The Rise of the Supreme Cultivation System S1",
+      "updatedAt": "2026-11-30T15:03",
+      "rating": "7.2",
+      "kategori": "vanrealsapp",
+      "genre": [
+        "Action",
+        "Martial Arts",
+        "Fantasy"'
+        "cultivating"
+      ],
+      "poster": "#",
+      "jadwal": "minggu",
+      "status": "end",
+      "studio": "ChineseDuniaQi X VanReals3dofficial",
+      "season": "2026",
+      "durasi": "12 Min/Eps",
+      "totalEp": "1",
+      "mulaiDari": 1,
+      "eps": {
+        "1": "YT_IimfR3RRRP8"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
+    },
+    {
+      "judul": "MALAM 1 SURO ARWAH PENASARAN YUE'ER",
+      "updatedAt": "2026-11-30T15:03",
+      "rating": "7.2",
+      "kategori": "vanrealsapp",
+      "genre": [
+        "Action",
+        "horor",
+        "mistis"
+      ],
+      "poster": "#",
+      "jadwal": "senin",
+      "status": "end",
+      "studio": "ChineseDuniaQi X VanReals3dofficial",
+      "season": "2026",
+      "durasi": "12 Min/Eps",
+      "totalEp": "1",
+      "mulaiDari": 1,
+      "eps": {
+        "1": "YT_zNolHYWMGXk"
+      },
+      "download": {
+        "sl": [
+          "#"
+        ]
+      }
+    },
   {
     "judul": "Dewi Pedang Ungu: Menaklukkan Alam Dewa | Donghua Cultivation Full Fight",
     "updatedAt": "2026-08-04T13:15",
